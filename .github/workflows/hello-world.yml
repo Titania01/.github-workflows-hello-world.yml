@@ -1,0 +1,22 @@
+name: Hello World
+
+on:
+  
+  push:
+    branches: [ "develop" ]
+ 
+  
+  workflow_dispatch:
+
+jobs:
+  
+  greet:
+   
+    runs-on: ubuntu-latest
+
+    steps:
+     
+      - name: Print Hello World
+        run: echo Hello, world!
+
+    
